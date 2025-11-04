@@ -1,0 +1,30 @@
+package javaapplication51;
+import java.lang.Math;
+import java.util.Scanner;
+public class JavaApplication51 {
+    public static void main(String[] args) {
+    Scanner scan=new Scanner(System.in);
+    int ges,til=0,rnd;
+    rnd=(int)(Math.random()*100);
+    boolean doun=false;
+    while(!doun){
+    System.out.println("Guess a number between 0-100:");
+    ges=scan.nextInt();
+    if(ges>rnd){
+    System.out.println("Guees is to large");
+    til++;
+    }
+    else if(ges<rnd) {
+      
+      System.out.println("Guees is to small");
+      til++;
+             
+       }
+    else{
+       System.out.println("You win");
+       doun=true;
+    }
+    System.out.printf("trils=%d%n",til);
+    }
+    }  
+}
